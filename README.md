@@ -18,7 +18,7 @@ APC UPS --USB--> ESP32-S3 (Tasmota) --Wi-Fi--> MQTT, web UI, rules
 
 ## Features
 
-<img width="359" height="560" alt="image" src="images/tasmota_ups_apc.png" />
+<img width="359" height="560" alt="image" src="images/tasmota_ups_apc_interface.png" />
 
 - Status, battery charge, runtime, input voltage, load and model name
 - MQTT telemetry, immediate publish on status change, web UI rows
