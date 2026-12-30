@@ -5,10 +5,9 @@
 [![Latest Version](https://img.shields.io/github/v/tag/aldweb/tasmota-ups-apc?label=Latest%20Version&logo=github&color=blue)](https://github.com/aldweb/tasmota-ups-apc/releases)
 [![License: MIT](https://img.shields.io/badge/License-GPL-yellow.svg)](https://opensource.org/licenses/GPL)
 
-<img width="431" height="324" alt="image" src="https://github.com/user-attachments/assets/52f6397d-5e54-41c4-b519-5aee7d88fda5" />
-
-
+<img width="431" height="324" align="left" alt="image" src="https://github.com/user-attachments/assets/52f6397d-5e54-41c4-b519-5aee7d88fda5" style="margin-right: 20px; margin-bottom: 20px;" />
 Turns an ESP32-S3 running [Tasmota](https://tasmota.github.io/docs/) into a network monitor for a USB APC UPS. No PC or Raspberry Pi has to stay on.
+<br clear="all" />
 
 ```
 APC UPS --USB--> ESP32-S3 (Tasmota) --Wi-Fi--> MQTT, web UI, rules
