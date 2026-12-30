@@ -46,6 +46,5 @@ GPL-3.0-only, like Tasmota.
 - USB transport inspired by [Driftah9/esp32-s3-nut-node](https://github.com/Driftah9/esp32-s3-nut-node) (declared MIT)
 - ES 850G2 report map checked against [NUT issue 1304](https://github.com/networkupstools/nut/issues/1304)
 - NIS protocol behaviour read from the [apcupsd sources](https://github.com/networkupstools/apcupsd); no code copied
-- Developed with the assistance of an AI model (Claude), tested on hardware by the maintainer as listed above
 
 APC, Back-UPS and Tasmota are names of their respective owners. This project is not affiliated with them.
