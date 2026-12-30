@@ -9,16 +9,17 @@
 Turns an ESP32-S3 running [Tasmota](https://tasmota.github.io/docs/) into a network monitor for a USB APC UPS. No PC or Raspberry Pi has to stay on.
 <br clear="all" />
 
+## Overview
 ```
 APC UPS --USB--> ESP32-S3 (Tasmota) --Wi-Fi--> MQTT, web UI, rules
                                              |-> NUT server      (TCP 3493)
                                              |-> apcupsd server  (TCP 3551)
 ```
 
+## Features
+
 <img width="359" height="560" alt="image" src="https://github.com/user-attachments/assets/5131dfe6-3c42-47e6-af3c-54a02030c544" />
 
-
-## Features
 - Status, battery charge, runtime, input voltage, load and model name
 - MQTT telemetry, immediate publish on status change, web UI rows
 - Read-only NUT and apcupsd (NIS) servers, each with a configurable port
