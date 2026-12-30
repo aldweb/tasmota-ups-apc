@@ -52,6 +52,18 @@ More: [HID details and new models](docs/HID.md), [troubleshooting](docs/TROUBLES
 ## Security
 Neither server authenticates anyone, and traffic is not encrypted. Use it on a trusted LAN only and never forward these ports to the Internet. Set a Tasmota web password.
 
+## Prebuilt firmware
+A ready-to-use binary is available: [`tasmota32s3-ups-apc_v16.1.0.bin`](firmware/tasmota32s3-ups-apc_v16.1.0.bin). It is for **ESP32-S3 boards with QIO flash** that already run Tasmota32-S3. It is not suitable for octal-flash (OPI) modules, and it does not use PSRAM.
+
+1. Install the standard Tasmota32-S3 firmware with the [Tasmota web installer](https://tasmota.github.io/install/) and set up Wi-Fi.
+2. In the Tasmota web UI, open **Firmware Upgrade → Upgrade by file upload**.
+3. Select the `.bin` file and click **Start upgrade**.
+4. After the reboot, connect the UPS to the native USB port (see [Hardware](docs/HARDWARE.md)).
+
+This file is an update image: do not flash it at address `0x0`. The serial console is on the UART port only. Do not upgrade from the official OTA URL afterwards, as this would remove the driver.
+
+Built from this repository and [Tasmota v16.1.0](https://github.com/arendst/Tasmota/tree/v16.1.0) (GPL-3.0). To build it yourself, see [Build and flash](docs/BUILD.md).
+
 ## License and credits
 GPL-3.0-only, like Tasmota.
 - USB transport inspired by [Driftah9/esp32-s3-nut-node](https://github.com/Driftah9/esp32-s3-nut-node) (declared MIT)
