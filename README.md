@@ -3,7 +3,7 @@
 [![Platform](https://img.shields.io/badge/Platform-ESP32-informational?logo=espressif&logoColor=white)](https://www.espressif.com/)
 [![Tasmota](https://img.shields.io/badge/Compatible%20with-Tasmota-00ADD8?logo=tasmota&logoColor=white)](https://tasmota.github.io/docs/)
 [![Latest Version](https://img.shields.io/github/v/tag/aldweb/tasmota-ups-apc?label=Latest%20Version&logo=github&color=blue)](https://github.com/aldweb/tasmota-ups-apc/releases)
-[![License: MIT](https://img.shields.io/badge/License-GPL-yellow.svg)](https://opensource.org/licenses/GPL)
+[![License: GPL](https://img.shields.io/badge/License-GPL-yellow.svg)](https://opensource.org/licenses/GPL)
 
 <img width="219" height="165" align="left" alt="image" src="images/back_ups_es_850g2.png" style="margin-right: 20px; margin-bottom: 20px;" />
 Turns an ESP32-S3 running [Tasmota](https://tasmota.github.io/docs/) into a network monitor for a USB APC UPS. So far, tested with a Back-UPS ES 850G2.
