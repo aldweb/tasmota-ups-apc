@@ -2,7 +2,7 @@
 
 [![Platform](https://img.shields.io/badge/Platform-ESP32-informational?logo=espressif&logoColor=white)](https://www.espressif.com/)
 [![Tasmota](https://img.shields.io/badge/Compatible%20with-Tasmota-00ADD8?logo=tasmota&logoColor=white)](https://tasmota.github.io/docs/)
-[![Latest Version](https://img.shields.io/github/v/tag/aldweb/tasmota-mielhvac-display-driver?label=Latest%20Version&logo=github&color=blue)](https://github.com/aldweb/tasmota-mielhvac-display-driver/releases)
+[![Latest Version](https://img.shields.io/github/v/tag/aldweb/tasmota-ups-apc?label=Latest%20Version&logo=github&color=blue)](https://github.com/aldweb/tasmota-ups-apc/releases)
 [![License: MIT](https://img.shields.io/badge/License-GPL-yellow.svg)](https://opensource.org/licenses/GPL)
 
 Turns an ESP32-S3 running [Tasmota](https://tasmota.github.io/docs/) into a network monitor for a USB APC UPS. No PC or Raspberry Pi has to stay on.
@@ -10,7 +10,7 @@ Turns an ESP32-S3 running [Tasmota](https://tasmota.github.io/docs/) into a netw
 ```
 APC UPS --USB--> ESP32-S3 (Tasmota) --Wi-Fi--> MQTT, web UI, rules
                                              |-> NUT server      (TCP 3493)
-                                             `-> apcupsd server  (TCP 3551)
+                                             |-> apcupsd server  (TCP 3551)
 ```
 
 ## Features
