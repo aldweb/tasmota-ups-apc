@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-GPL-yellow.svg)](https://opensource.org/licenses/GPL)
 
 <img width="431" height="324" align="left" alt="image" src="images/back_ups_es_850g2.png" style="margin-right: 20px; margin-bottom: 20px;" />
-Turns an ESP32-S3 running [Tasmota](https://tasmota.github.io/docs/) into a network monitor for a USB APC UPS. No PC or Raspberry Pi has to stay on.
+Turns an ESP32-S3 running [Tasmota](https://tasmota.github.io/docs/) into a network monitor for a USB APC UPS. So far, tested with a Back-UPS ES 850G2.
 <br clear="all" />
 
 ## Overview
